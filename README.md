@@ -168,17 +168,17 @@ passions: Clean Code, Open Source, Deep Learning, Problem Solving
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ADITYAKUMARSINGH16/ADITYAKUMARSINGH16/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ADITYAKUMARSINGH16/ADITYAKUMARSINGH16/output/github-contribution-grid-snake.svg">
-    <img alt="Aditya's GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/ADITYAKUMARSINGH16/ADITYAKUMARSINGH16/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ADITYAKUMARSINGH16/ADITYAKUMARSINGH16/snake/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ADITYAKUMARSINGH16/ADITYAKUMARSINGH16/snake/github-contribution-grid-snake.svg">
+    <img alt="Aditya's GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/ADITYAKUMARSINGH16/ADITYAKUMARSINGH16/snake/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 
   <br /><br />
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ADITYAKUMARSINGH16&bg_color=0d1117&color=e2e8f0&line=38bdf8&point=f43f5e&area=true&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ADITYAKUMARSINGH16&bg_color=ffffff&color=1e293b&line=0284c7&point=e11d48&area=true&hide_border=true" />
-    <img alt="Aditya's 31-Day Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=ADITYAKUMARSINGH16&bg_color=0d1117&color=e2e8f0&line=38bdf8&point=f43f5e&area=true&hide_border=true" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ADITYAKUMARSINGH16&bg_color=0d1117&color=e2e8f0&line=38bdf8&point=f43f5e&area=true&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ADITYAKUMARSINGH16&bg_color=ffffff&color=1e293b&line=0284c7&point=e11d48&area=true&hide_border=true" />
+    <img alt="Aditya's 31-Day Contribution Activity Graph" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ADITYAKUMARSINGH16&bg_color=0d1117&color=e2e8f0&line=38bdf8&point=f43f5e&area=true&hide_border=true" width="100%" />
   </picture>
 
   <br /><br />
@@ -248,17 +248,23 @@ passions: Clean Code, Open Source, Deep Learning, Problem Solving
 
 ---
 
+<!--
+GitHub Trophies temporarily disabled: public github-profile-trophy.vercel.app
+currently returns HTTP 402 (Payment Required). Re-enable with your own forked
+Vercel instance URL when ready:
+
 ### 🏆 GitHub Trophies
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=ADITYAKUMARSINGH16&theme=tokyonight&no-bg=true&no-frame=true&column=7&row=1" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=ADITYAKUMARSINGH16&theme=flat&no-bg=true&no-frame=true&column=7&row=1" />
-    <img src="https://github-profile-trophy.vercel.app/?username=ADITYAKUMARSINGH16&theme=tokyonight&no-bg=true&no-frame=true&column=7&row=1" alt="Aditya's GitHub Trophies" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://YOUR-TROPHY-INSTANCE.vercel.app/?username=ADITYAKUMARSINGH16&theme=tokyonight&no-bg=true&no-frame=true&column=7&row=1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://YOUR-TROPHY-INSTANCE.vercel.app/?username=ADITYAKUMARSINGH16&theme=flat&no-bg=true&no-frame=true&column=7&row=1" />
+    <img src="https://YOUR-TROPHY-INSTANCE.vercel.app/?username=ADITYAKUMARSINGH16&theme=tokyonight&no-bg=true&no-frame=true&column=7&row=1" alt="Aditya's GitHub Trophies" />
   </picture>
 </div>
 
 ---
+-->
 
 ### 🧩 Problem Solving & Competitive Programming
 

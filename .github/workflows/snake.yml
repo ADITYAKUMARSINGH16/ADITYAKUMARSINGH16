@@ -26,11 +26,11 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      # Push the content of <build_dir> to a branch
-      - name: Push github-contribution-grid-snake.svg to the output branch
+      # Push the content of <build_dir> to a dedicated branch (avoids racing with 3D contrib on output)
+      - name: Push github-contribution-grid-snake.svg to the snake branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
-          target_branch: output
+          target_branch: snake
           build_dir: dist
           keep_files: true
         env:
